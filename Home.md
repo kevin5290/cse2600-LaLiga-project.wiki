@@ -2,8 +2,6 @@
 
 CSE 2600 | Group 8 | Eric Trombly, Kevin Hills, Oladapo-Ireayo Osuntokun Jr.
 
-> Working outline for the team. Replace prompts with completed project findings before submission.
-
 ## Introduction
 - Research question: Can a team’s past performance help predict whether it will win its next home match?
 - Scope: We used match results from the 2024–2025 La Liga season to test whether information available before kickoff, such as how many goals each team usually scores or allows, can improve on a simple prediction rule.
