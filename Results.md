@@ -2,13 +2,16 @@
 
 ## Model Performance
 
+Both models were evaluated on the same 86 matches held out for testing. Logistic regression used four predictors based on each team's historical goals scored and allowed. LDA used all ten predictors. The majority-class baseline predicted a draw or away win for every match and got 47 out of 86 correct.
+
 | Model | Training Accuracy | Test Accuracy |
 |---|---|---|
-| Majority-class baseline | — | — |
-| Logistic regression | — | — |
-| LDA | — | — |
+| Majority-class baseline | [Insert training value] | 54.7% (47/86) |
+| Logistic regression | 66.8% | 71.0% (61/86) |
+| LDA | [Insert LDA training value] | 69.8% (60/86) |
 
 ## Visualizations
+<img width="341" height="282" alt="image" src="https://github.com/user-attachments/assets/2729c0e5-183a-41c2-a4d7-e5af25f232b4" />
 - Insert confusion matrices and relevant comparison graphs.
 
 ## Comparison
