@@ -12,9 +12,11 @@ Both models were evaluated on the same 86 matches held out for testing. Logistic
 
 ## Visualizations
 <img width="341" height="282" alt="image" src="https://github.com/user-attachments/assets/2729c0e5-183a-41c2-a4d7-e5af25f232b4" />
-- Insert confusion matrices and relevant comparison graphs.
+<img width="342" height="287" alt="image" src="https://github.com/user-attachments/assets/5025c323-f5b8-4617-8a66-2f7fa64795af" />
 
 ## Comparison
+Both models improved on the majority-class baseline. Logistic regression got 14 more
+
 - Explain which model performed better on unseen matches and why it is preferable (or whether results are similar).
 - Discuss errors and performance relative to the baseline.
 - Link relevant code and figures.
