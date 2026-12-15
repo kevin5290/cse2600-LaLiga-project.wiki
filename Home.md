@@ -3,9 +3,12 @@
 CSE 2600 | Group 8 | Eric Trombly, Kevin Hills, Oladapo-Ireayo Osuntokun Jr.
 
 ## Introduction
-- Research question: Can a team’s past performance help predict whether it will win its next home match?
-- Scope: We used match results from the 2024–2025 La Liga season to test whether information available before kickoff, such as how many goals each team usually scores or allows, can improve on a simple prediction rule.
-- Methodology: We treated this as a two-outcome prediction problem. The home team either wins, or the match ends in a draw or an away win. We compared logistic regression and linear discriminant analysis (LDA) on the same later matches. We looked at both overall accuracy and how often each model correctly identified a home win, since a model can perform well overall and still miss many wins.
+Research question: 
+- Can a team’s past performance help predict whether it will win its next home match?
+Scope: 
+- We used match results from the 2024–2025 La Liga season to test whether information available before kickoff, such as how many goals each team usually scores or allows, can improve on a simple prediction rule.
+Methodology: 
+- We treated this as a two-outcome prediction problem. The home team either wins, or the match ends in a draw or an away win. We compared logistic regression and linear discriminant analysis (LDA) on the same later matches. We looked at both overall accuracy and how often each model correctly identified a home win, since a model can perform well overall and still miss many wins.
 
 ## Table of Contents
 
