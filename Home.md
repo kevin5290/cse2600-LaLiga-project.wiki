@@ -11,6 +11,7 @@ CSE 2600 | Group 8 | Eric Trombly, Kevin Hills, Oladapo-Ireayo Osuntokun Jr.
 
 ## Table of Contents
 1. [Introduction](Home)
+Can a team's past performance help predict whether it will win its next home match?
 2. [Data and Preprocessing](Data)
 3. [Modeling Methods](Methods)
 4. [Results](Results)
