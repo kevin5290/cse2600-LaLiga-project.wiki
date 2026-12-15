@@ -6,14 +6,14 @@ Both models were evaluated on the same 86 matches held out for testing. Logistic
 
 <html>
 <body>
-<!--StartFragment-->
+<--StartFragment-->
 Held-out test metric | Logistic regression | LDA
 -- | -- | --
 Overall accuracy | 71.0% (61/86) | 69.8% (60/86)
 Actual home wins correctly predicted | 51.3% (20/39) | 56.4% (22/39)
 Actual draws or away wins correctly predicted | 87.2% (41/47) | 80.9% (38/47)
 
-<!--EndFragment-->
+<--EndFragment-->
 </body>
 </html>
 
