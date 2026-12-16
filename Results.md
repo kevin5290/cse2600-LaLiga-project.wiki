@@ -1,7 +1,3 @@
-Page Notes:
-- Explain which model performed better on unseen matches and why it is preferable (or whether results are similar).
-- Discuss errors and performance relative to the baseline.
-- Link relevant code and figures.
 
 # Results
 
